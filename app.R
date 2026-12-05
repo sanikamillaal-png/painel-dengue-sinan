@@ -1,6 +1,12 @@
 # ===============================================================
 # Painel SINAN - DENGUE
 #  NVEPI DIRAPS Norte-DF
+#
+#  Uma primeira versão deste painel foi elaborada por:
+#   - Luiza Sousa da Silva — Médica veterinária, especialista em
+#     Vigilância em Saúde (UnB/HUB)
+#   - Bianca Mayra de Moraes Alves Fragoso — Enfermeira, especialista em
+#     Vigilância em Saúde (UnB/HUB)
 # ===============================================================
 
 library(shiny)
